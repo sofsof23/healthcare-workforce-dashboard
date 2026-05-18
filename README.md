@@ -109,4 +109,4 @@ MIT — see `LICENSE`.
 ## Author
 
 **Safiya Khan** — CS (AI) student at Euclea University, Riyadh.
-[Portfolio](https://safiyakhan.netlify.app) · LinkedIn _(add link)_
+[Portfolio](https://safiyakhan.netlify.app) · 
